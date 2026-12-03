@@ -1,9 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://16-bead-game.raxzen.in/</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>daily</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://16-bead-game.raxzen.in/og-image.png</image:loc>
+      <image:title>16 Bead Game Online - 16 Guti Sholo Guti</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://16-bead-game.raxzen.in/images/16-beads-board.png</image:loc>
+      <image:title>16 Bead Game 37-Point Strategy Board</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://16-bead-game.raxzen.in/images/16-beads-ai-mode.png</image:loc>
+      <image:title>Single Player AI and 2-Player Modes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://16-bead-game.raxzen.in/images/16-beads-rules-capture.png</image:loc>
+      <image:title>Chain Jump Captures and Bonus Moves</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://16-bead-game.raxzen.in/about.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://16-bead-game.raxzen.in/privacy.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://16-bead-game.raxzen.in/llms.txt</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

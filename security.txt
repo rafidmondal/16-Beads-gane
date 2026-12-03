@@ -1,0 +1,4 @@
+Contact: mailto:radidmondal@gmail.com
+Contact: https://t.me/rafidmondal
+Canonical: https://16-bead-game.raxzen.in/.well-known/security.txt
+Preferred-Languages: en, bn, hi

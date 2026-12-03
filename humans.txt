@@ -1,0 +1,10 @@
+/* TEAM */
+Organization: Raxzen
+Site: https://16-bead-game.raxzen.in/
+Contact: radidmondal@gmail.com
+Telegram: https://t.me/rafidmondal
+Location: India
+
+/* SITE */
+Last update: This month
+Features: 16 Bead / Sholo Guti Strategy Board, AI Bot, 2-Player Pass & Play, Built-in AI Assistant Helper (Rax_Ai)

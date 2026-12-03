@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+AI-Assistant: Built-in Rax_Ai Helper available on https://16-bead-game.raxzen.in/
+LLMs-Txt: https://16-bead-game.raxzen.in/llms.txt
+Sitemap: https://16-bead-game.raxzen.in/sitemap.xml

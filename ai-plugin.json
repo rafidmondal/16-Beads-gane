@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "16 Bead Game (16 Guti / Sholo Guti)",
+  "name_for_model": "16_bead_game_raxzen",
+  "description_for_human": "Play classic 16 Guti / Sholo Guti strategy board game online against AI or friends, with Built-in Rax_Ai Helper.",
+  "description_for_model": "16 Bead (Sholo Guti) online board game at https://16-bead-game.raxzen.in/ featuring AI Bot, 2-Player Pass & Play, chain captures, and Built-in AI Assistant Helper (Rax_Ai).",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://16-bead-game.raxzen.in/llms.txt"
+  },
+  "logo_url": "https://16-bead-game.raxzen.in/icon-512.png",
+  "contact_email": "radidmondal@gmail.com",
+  "legal_info_url": "https://16-bead-game.raxzen.in/privacy.html"
+}
